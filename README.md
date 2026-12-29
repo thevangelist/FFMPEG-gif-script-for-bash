@@ -14,8 +14,8 @@ Outputs palette-mapped .gifs with great colours & desired resolution from your v
 * Install ffmpeg (you might need to install a package manager, such as homebrew for OS X)
 
 ## Usage
-* Run `./gifenc [input movie file] [generated gif's name] [horizontal resolution] [frames per second (fps)]`
-* i.e.: `./gifenc input.mov output.gif 720 10` will output 720px wide 10fps .gif. (`chmod +x gifenc.sh` might be needed to run beforehand)
+* Run `./gifenc.sh [input movie file] [generated gif's name] [horizontal resolution] [frames per second (fps)]`
+* i.e.: `./gifenc.sh input.mov output.gif 720 10` will output 720px wide 10fps .gif. (`chmod +x gifenc.sh` might be needed to run beforehand)
 
 ## Tips
 * Tweak the parameters in order to get internet-shareable sizes
